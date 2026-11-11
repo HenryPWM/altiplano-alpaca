@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrar pedido | Altiplano Alpaca</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Altiplano Alpaca</h1>
+    <p>Registro de pedidos de artesanías textiles · Región Puno</p>
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#productos">Productos</a></li>
+        <li><a href="pedido.html" aria-current="page">Hacer pedido</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Formulario de pedido en línea</h2>
+
+      <div class="resumen-visual">
+        <img src="img/chalina.jpg" alt="Chalina tejida con lana de alpaca disponible para pedido">
+        <div>
+          <h3>Reserva tus prendas artesanales</h3>
+          <p class="texto-lectura">
+            Completa tus datos de contacto, elige la prenda disponible y selecciona la modalidad de entrega.
+            El recojo en tienda en Puno no tiene costo adicional (S/ 0.00).
+          </p>
+        </div>
+      </div>
+
+      <form id="pedido" class="formulario-pedido" action="/pedidos" method="post">
+        <fieldset>
+          <legend>Datos del cliente</legend>
+
+          <div class="campo">
+            <label for="nombre">Nombre completo (obligatorio)</label>
+            <input id="nombre" name="nombre" type="text" required minlength="3" maxlength="80" autocomplete="name" title="Ingresa tu nombre completo con al menos 3 caracteres" aria-describedby="ayuda-nombre">
+            <p id="ayuda-nombre" class="ayuda">Mínimo 3 caracteres. Ejemplo: María Quispe.</p>
+          </div>
+
+          <div class="campo">
+            <label for="celular">Celular (obligatorio)</label>
+            <input id="celular" name="celular" type="tel" required pattern="9[0-9]{8}" maxlength="9" autocomplete="tel" title="Debe contener 9 dígitos numéricos y empezar en 9, por ejemplo 951234567" aria-describedby="ayuda-celular">
+            <p id="ayuda-celular" class="ayuda">9 dígitos, empieza en 9. Ejemplo: 951234567.</p>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico (opcional)</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" title="Ingresa un correo válido como nombre@dominio.com" aria-describedby="ayuda-correo">
+            <p id="ayuda-correo" class="ayuda">Opcional. Ejemplo: cliente@correo.com.</p>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Detalle del pedido</legend>
+
+          <div class="campo">
+            <label for="producto">Prenda artesanal (obligatorio)</label>
+            <select id="producto" name="producto" required aria-describedby="ayuda-producto">
+              <option value="">-- Selecciona una prenda --</option>
+              <option value="chalina">Chalina de alpaca — S/ 65.00 (Disponible)</option>
+              <option value="gorro">Gorro artesanal — S/ 40.00 (Disponible)</option>
+              <option value="guantes">Guantes artesanales — S/ 35.00 (Disponible)</option>
+              <option value="poncho" disabled>Poncho tradicional — S/ 120.00 (Agotado)</option>
+            </select>
+            <p id="ayuda-producto" class="ayuda">Solo pueden seleccionarse prendas disponibles.</p>
+          </div>
+
+          <div class="campo">
+            <label for="cantidad">Cantidad de unidades (obligatorio)</label>
+            <input id="cantidad" name="cantidad" type="number" required min="1" max="20" step="1" value="1" title="Ingresa una cantidad entre 1 y 20 unidades" aria-describedby="ayuda-cantidad">
+            <p id="ayuda-cantidad" class="ayuda">Mínimo 1 y máximo 20 unidades por pedido.</p>
+          </div>
+
+          <div class="campo">
+            <label for="fecha-entrega">Fecha deseada de recojo o envío (obligatorio)</label>
+            <input id="fecha-entrega" name="fecha_entrega" type="date" required min="2026-11-11" aria-describedby="ayuda-fecha">
+            <p id="ayuda-fecha" class="ayuda">Elige una fecha igual o posterior a hoy.</p>
+          </div>
+
+          <fieldset class="grupo-radio">
+            <legend>Modalidad de entrega (obligatorio)</legend>
+            <div class="radio-opcion">
+              <input id="entrega-recojo" name="modalidad" type="radio" value="recojo" required checked>
+              <label for="entrega-recojo">Recojo en tienda en Puno (envío S/ 0.00)</label>
+            </div>
+            <div class="radio-opcion">
+              <input id="entrega-envio" name="modalidad" type="radio" value="envio">
+              <label for="entrega-envio">Envío a domicilio o agencia</label>
+            </div>
+          </fieldset>
+
+          <div class="campo">
+            <label for="direccion">Dirección o referencia (si elegiste envío)</label>
+            <input id="direccion" name="direccion" type="text" maxlength="120" autocomplete="street-address" aria-describedby="ayuda-direccion">
+            <p id="ayuda-direccion" class="ayuda">Ciudad, dirección o agencia de destino.</p>
+          </div>
+        </fieldset>
+
+        <div class="acciones-form">
+          <button type="submit" class="btn btn-primario">Enviar pedido</button>
+          <a class="btn btn-secundario" href="index.html">Volver al catálogo</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <h2>Contáctanos</h2>
+    <p>Ubicación: Puno, Perú</p>
+    <p>Teléfono: 981 556 892</p>
+    <p>Correo: andreejuarezsantander@gmail.com</p>
+    <p>© 2026 Altiplano Alpaca.</p>
+  </footer>
+</body>
+</html>
