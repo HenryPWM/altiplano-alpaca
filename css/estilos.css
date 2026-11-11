@@ -11,7 +11,7 @@ body {
   color: #3e3026;
 }
 
-:focus-visible {
+:focus {
   outline: 3px solid #1f5fae;
   outline-offset: 2px;
 }
