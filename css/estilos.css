@@ -11,7 +11,8 @@ body {
   color: #3e3026;
 }
 
-:focus {
+:focus,
+input[type="date"]:focus-within {
   outline: 3px solid #1f5fae;
   outline-offset: 2px;
 }
