@@ -29,3 +29,13 @@ function mostrarTotalPedido() {
 selectorProducto.addEventListener("change", mostrarTotalPedido);
 campoCantidad.addEventListener("input", mostrarTotalPedido);
 mostrarTotalPedido();
+
+// La fecha mínima del pedido es el día de hoy, en la hora local (formato AAAA-MM-DD).
+function obtenerFechaDeHoy() {
+  const hoy = new Date();
+  const mes = String(hoy.getMonth() + 1).padStart(2, "0");
+  const dia = String(hoy.getDate()).padStart(2, "0");
+  return `${hoy.getFullYear()}-${mes}-${dia}`;
+}
+
+document.querySelector("#fecha-entrega").setAttribute("min", obtenerFechaDeHoy());
