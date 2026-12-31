@@ -42,59 +42,9 @@
         Conoce nuestros productos artesanales elaborados con dedicación, con precio actualizado y estado de disponibilidad.
       </p>
 
-      <div class="catalogo">
-        <article class="producto">
-          <div>
-            <img src="img/chalina.jpg" alt="Chalina tejida con lana de alpaca">
-            <h3>Chalina de alpaca</h3>
-            <p>Chalina suave y abrigadora, ideal para protegerse del frío del altiplano.</p>
-          </div>
-          <div>
-            <p class="precio">S/ 65.00</p>
-            <p class="estado estado-disponible">Disponible</p>
-            <a class="btn btn-primario" href="pedido.html">Pedir prenda</a>
-          </div>
-        </article>
-
-        <article class="producto destacado">
-          <div>
-            <img src="img/gorro.jpg" alt="Gorro artesanal de lana de alpaca">
-            <h3>Gorro artesanal</h3>
-            <p>Gorro tejido con diseños tradicionales y colores representativos de los Andes.</p>
-          </div>
-          <div>
-            <p class="precio">S/ 40.00</p>
-            <p class="estado estado-disponible">Disponible</p>
-            <a class="btn btn-primario" href="pedido.html">Pedir prenda</a>
-          </div>
-        </article>
-
-        <article class="producto">
-          <div>
-            <img src="img/guantes.jpg" alt="Guantes tejidos artesanalmente">
-            <h3>Guantes artesanales</h3>
-            <p>Guantes tejidos a mano, cómodos y resistentes para las bajas temperaturas.</p>
-          </div>
-          <div>
-            <p class="precio">S/ 35.00</p>
-            <p class="estado estado-disponible">Disponible</p>
-            <a class="btn btn-primario" href="pedido.html">Pedir prenda</a>
-          </div>
-        </article>
-
-        <article class="producto">
-          <div>
-            <img src="img/poncho.jpg" alt="Poncho tradicional elaborado con lana">
-            <h3>Poncho tradicional</h3>
-            <p>Prenda artesanal inspirada en los diseños y las tradiciones de Puno.</p>
-          </div>
-          <div>
-            <p class="precio">S/ 120.00</p>
-            <p class="estado estado-agotado">Agotado</p>
-            <button type="button" class="btn" disabled>Agotado</button>
-          </div>
-        </article>
-      </div>
+      <p id="resumen" class="resumen-catalogo">Cargando productos...</p>
+      <div id="catalogo" class="catalogo"></div>
+      <noscript><p>Activa JavaScript para ver el catálogo.</p></noscript>
     </section>
 
     <section id="nosotros">
@@ -118,6 +68,8 @@
     <p>© 2026 Altiplano Alpaca.</p>
   </footer>
 
+  <script src="js/productos.js"></script>
+  <script src="js/catalogo.js"></script>
   <script src="js/dom.js"></script>
 </body>
 </html>
