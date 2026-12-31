@@ -3,7 +3,7 @@
 Plataforma web del emprendimiento de artesanías textiles de lana de alpaca (región Puno).
 
 ## Integrantes
-- Henry Andree Juarez Santander · [usuario-github] (trabajo individual)
+- Henry Andree Juarez Santander · HenryPWM (trabajo individual)
 
 ## Cómo abrir el proyecto
 Abrir la carpeta `altiplano-alpaca` en Visual Studio Code y servir `index.html` o `pedido.html` con un servidor local (por ejemplo, Live Server).
