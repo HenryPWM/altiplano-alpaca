@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Registrar pedido | Altiplano Alpaca</title>
   <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="data:,">
 </head>
 <body>
   <header>
@@ -104,6 +105,8 @@
           </div>
         </fieldset>
 
+        <p id="total-pedido" class="total-pedido" aria-live="polite">Calculando...</p>
+
         <div class="acciones-form">
           <button type="submit" class="btn btn-primario">Enviar pedido</button>
           <a class="btn btn-secundario" href="index.html">Volver al catálogo</a>
@@ -119,5 +122,8 @@
     <p>Correo: andreejuarezsantander@gmail.com</p>
     <p>© 2026 Altiplano Alpaca.</p>
   </footer>
+
+  <script src="js/productos.js"></script>
+  <script src="js/pedido.js"></script>
 </body>
 </html>

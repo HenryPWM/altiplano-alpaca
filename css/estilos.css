@@ -320,6 +320,14 @@ select {
   font-weight: 500;
 }
 
+.total-pedido {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #573b2a;
+}
+
 .acciones-form {
   grid-column: 1 / -1;
   display: flex;

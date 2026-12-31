@@ -1,0 +1,43 @@
+// Datos de las prendas. Los usan el catálogo (index.html) y el formulario (pedido.html).
+const productos = [
+  {
+    id: "chalina",
+    nombre: "Chalina de alpaca",
+    detalle: "Chalina suave y abrigadora, ideal para protegerse del frío del altiplano.",
+    precio: 65,
+    disponible: true,
+    destacado: false,
+    imagen: "img/chalina.jpg",
+    alt: "Chalina tejida con lana de alpaca",
+  },
+  {
+    id: "gorro",
+    nombre: "Gorro artesanal",
+    detalle: "Gorro tejido con diseños tradicionales y colores representativos de los Andes.",
+    precio: 40,
+    disponible: true,
+    destacado: true,
+    imagen: "img/gorro.jpg",
+    alt: "Gorro artesanal de lana de alpaca",
+  },
+  {
+    id: "guantes",
+    nombre: "Guantes artesanales",
+    detalle: "Guantes tejidos a mano, cómodos y resistentes para las bajas temperaturas.",
+    precio: 35,
+    disponible: true,
+    destacado: false,
+    imagen: "img/guantes.jpg",
+    alt: "Guantes tejidos artesanalmente",
+  },
+  {
+    id: "poncho",
+    nombre: "Poncho tradicional",
+    detalle: "Prenda artesanal inspirada en los diseños y las tradiciones de Puno.",
+    precio: 120,
+    disponible: false,
+    destacado: false,
+    imagen: "img/poncho.jpg",
+    alt: "Poncho tradicional elaborado con lana",
+  },
+];
