@@ -19,4 +19,4 @@ Se utilizó asistencia de IA generativa (Antigravity / Gemini) para apoyar en la
 | 3 | Cambios de contenido, atributo y clase | `js/dom.js` |
 | 4 | Catálogo generado desde un arreglo de objetos | `js/productos.js`, `js/catalogo.js` |
 
-En la G-06 se usó además Claude (Anthropic) para escribir los scripts y preparar la entrega.
+En las correcciones y pruebas de la G-05 y en la G-06 se usó además Claude (Anthropic) para escribir código, probarlo y preparar las entregas.
