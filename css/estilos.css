@@ -116,6 +116,11 @@ section img {
   color: #754b32;
 }
 
+.lema-resaltado {
+  border-left: 4px solid #8c3b19;
+  padding-left: 0.75rem;
+}
+
 .catalogo {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
