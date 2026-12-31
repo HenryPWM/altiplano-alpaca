@@ -39,3 +39,16 @@ function obtenerFechaDeHoy() {
 }
 
 document.querySelector("#fecha-entrega").setAttribute("min", obtenerFechaDeHoy());
+
+// La dirección es obligatoria solo cuando se elige envío.
+const campoDireccion = document.querySelector("#direccion");
+const opcionEnvio = document.querySelector("#entrega-envio");
+
+function actualizarDireccionObligatoria() {
+  campoDireccion.required = opcionEnvio.checked;
+}
+
+for (const opcion of document.querySelectorAll('input[name="modalidad"]')) {
+  opcion.addEventListener("change", actualizarDireccionObligatoria);
+}
+actualizarDireccionObligatoria();
